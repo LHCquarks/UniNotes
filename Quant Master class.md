@@ -248,6 +248,62 @@ What is $\braket{\Omega}$ and $P(0)$, $P(2)$
 - Show how it works
 - State conventions
 Apply it on 
+## Uncertainty principle
+### Schwartz inequality
+$$
+\begin{align}
+|a \cdot b| &= |a| |b| |\cos \theta| \\
+&\le |a||b| \\
+|a\cdot b|^2 &\le |a|^2 |b|^2
+\end{align}
+$$
+similarly in our bra ket notation:
+$$
+\begin{align}
+|\braket{\psi_a | \psi_b}|^2 \le  \braket{\psi_a | \psi_a} \braket{\psi_b | \psi_b}
+\end{align}
+$$
+This will be important
+### $\sigma_A^2$
+Consider an observable $A$. Then as discussed before it's uncertainty is given by:
+$$
+\begin{align}
+\sigma_A^2 &= \braket{\psi | (\hat A - \braket{A})^2| \psi}\\
+\end{align}
+$$
+Define a new operator $\hat a$ as $\hat A - \braket{A}$, then we get:
+$$
+\begin{align}
+\sigma_A^2 = \braket{\psi | \hat a^2 | \psi }
+\end{align}
+$$
+Do the same with $B$ so that:
+$$
+\begin{align}
+\hat b &= \hat B - \braket{B} \\
+\sigma_B^2 &= \braket{\psi | \hat b^2 | \psi}
+\end{align}
+$$
+### The uncertainty principle
+Take the product $\sigma_A^2 \sigma_B^2$:
+$$
+\begin{align}
+\sigma_A^2 \sigma_B^2 &= \braket{\psi | \hat a^2 |\psi} \braket{\psi|\hat b^2 | \psi} \\
+&= \braket{\hat a \psi | \hat a \psi} \braket{\hat b \psi | \hat b \psi} \\
+& \le |\braket{\hat a \psi | \hat b \psi}|^2 \\
+& \le |\braket{\psi | \hat a \hat b | \psi}|^2
+\end{align}
+$$
+Lets inspect this $\braket{\psi | \hat a \hat b | \psi}$ a little more. Splitting it up into it's hermitian and antihermitian parts:
+$$
+\begin{align}
+\hat a \hat b &= \frac{1}{2}[\hat a \hat b + \hat b \hat a] + \frac{1}{2}[\hat a \hat b - \hat b \hat a] \\
+&= \frac{1}{2}[\hat a \hat b + \hat b \hat a] + \frac{1}{2}[\hat a , \hat b] \\
+\end{align}
+$$
+<% tp.file.cursor(2) %>
+
+
 
 
 
