@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Maths/MATH1081/Set Theory and Functions/Operations.md",
+                "file": "Maths/MATH1081/Number Theory and Relations/Relations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Operations"
+              "title": "Relations"
             }
           }
         ]
@@ -176,6 +176,21 @@
   },
   "active": "de379d0141360bb5",
   "lastOpenFiles": [
+    "Maths/MATH1081/Set Theory and Functions/Operations.md",
+    "Phys/PHYS3114/Optics/Diffraction Problems.md",
+    "Phys/PHYS2113/Special Relativity/Lorentz Transformations.md",
+    "Phys/PHYS2113/Special Relativity/Special Relativity.md",
+    "Maths/MATH1081/Number Theory and Relations/Relations.md",
+    "Maths/MATH1081/Set Theory and Functions/Set theory and functions.md",
+    "Maths/MATH1081/Set Theory and Functions/Set Relations.md",
+    "Maths/MATH1081/Set Theory and Functions/Set Algebra laws.md",
+    "Maths/MATH1081/Set Theory and Functions/Objects.md",
+    "Maths/MATH1081/Set Theory and Functions/Functions.md",
+    "Maths/MATH1081/Number Theory and Relations/Modular Arithmatic.md",
+    "Maths/MATH1081/Number Theory and Relations/GCD.md",
+    "Phys/PHYS2113/Oscillators/Damped Harmonic Oscillator.md",
+    "Phys/PHYS2113/Oscillators/Driven Harmonic Oscillator.md",
+    "Phys/PHYS2113/Oscillators/Generalized Oscillators.md",
     "Phys/PHYS3114/Electrodynamics/Electrodynamics.md",
     "Phys/PHYS3114/Electrodynamics/Multipole expansion.md",
     "Phys/PHYS3114/Optics/Optics.md",
@@ -187,21 +202,6 @@
     "Phys/PHYS3114/Electrodynamics/Larmor's Formula.md",
     "Phys/PHYS2114/Special Tech/Multi-pole Expansion.md",
     "Phys/PHYS2114/Electromagnetism/EM waves.md",
-    "Phys/PHYS3114/Electrodynamics/Dipole-Potentials and Radiation.md",
-    "Phys/PHYS2114/Electromagnetism/Maxwell's Equations.md",
-    "Phys/PHYS2111/Solutions to SE/The simple harmonic oscillator.md",
-    "Phys/PHYS2111/Solutions to SE/Square well potential.md",
-    "Phys/PHYS2111/Solutions to SE/The Delta Potential.md",
-    "Phys/PHYS2111/Commutators and simultaneous measurements.md",
-    "Phys/PHYS2111/Expectation and uncertanty.md",
-    "Maths/MATH2621/Complex Functions/Singularities.md",
-    "Maths/MATH2621/Complex Functions/Residues.md",
-    "Maths/MATH2621/Series/Laurent Series.md",
-    "Phys/PHYS3114/Electrodynamics/Finding potentials and Jefimenko's equations.md",
-    "Maths/MATH1081/Set Theory and Functions/Functions.md",
-    "Phys/PHYS3114/Optics/Scalar Waves.md",
-    "Phys/PHYS1241/Waves/Optics/Slits/Young's Interference Experiment.md",
-    "Phys/PHYS1241/Waves/Phasors.md",
     "Phys/PHYS3114/Electrodynamics/Pasted image 20261025123611.png",
     "Phys/PHYS3114/Optics/Pasted image 20261024125012.png",
     "Phys/PHYS3114/Optics/Pasted image 20261024124517.png",
