@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -231,12 +231,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2d10558a46f5b6f9",
+  "active": "a5e6be9c486752e3",
   "lastOpenFiles": [
-    "Quant Master class.md",
-    "Phys/PHYS2111/Maths of quantum mechanics.md",
-    "Phys/PHYS2111/Multiple Particles.md",
     "Phys/PHYS2111/Commutators and simultaneous measurements.md",
+    "Phys/PHYS2111/Multiple Particles.md",
+    "Quant Master class.md",
+    "Phys/PHYS2111/Common operators.md",
+    "Phys/PHYS2111/Maths of quantum mechanics.md",
     "QMC Extras.md",
     "Phys/PHYS2114/Electromagnetism/Skin Effect.md",
     "Maths/MATH2621/Complex Specific Calculus/Jordan's Lemma.md",
@@ -258,7 +259,6 @@
     "Phys/PHYS3114/Electrodynamics/Electrodynamics.md",
     "Phys/PHYS3114/Electrodynamics/Multipole expansion.md",
     "Phys/PHYS3114/Optics/Optics.md",
-    "Phys/PHYS3114/Optics/Geometric Optics.md",
     "Phys/PHYS3114/Electrodynamics/Pasted image 20261025123611.png",
     "Phys/PHYS3114/Optics/Pasted image 20261024125012.png",
     "Phys/PHYS3114/Optics/Pasted image 20261024124517.png",

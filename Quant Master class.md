@@ -247,7 +247,26 @@ What is $\braket{\Omega}$ and $P(0)$, $P(2)$
 - Show tensor product
 - Show how it works
 - State conventions
-Apply it on 
+### An example
+Say that we have a system of two particles both with a spin that have an wave function of:
+$$
+\begin{align}
+\ket \psi = \frac{1}{\sqrt 2}(\ket u - \ket d) \otimes (\ket u) \\
+\end{align}
+$$
+Find $\braket {\sigma_z \otimes \sigma_x}$
+$$
+\begin{align}
+\braket {\sigma_z \otimes \sigma_x} &= \braket{\psi | \sigma_z \otimes \sigma_x | \psi} \\
+&= \bra \psi \frac{1}{\sqrt 2}(\sigma_z \otimes \sigma_x)([\ket u - \ket d] \otimes \ket u) \\
+&= \bra \psi \frac{1}{\sqrt 2}(\sigma_z[\ket u - \ket d]) \otimes \sigma_x\ket u) \\
+&= \frac{1}{\sqrt 2} \bra \psi (\ket u + \ket d) \otimes \ket d) \\
+&= \frac{1}{2} (\bra u - \bra d)\otimes(\bra u) (\ket u + \ket d) \otimes \ket d) \\
+&= \frac{1}{2} (\bra u - \bra d)(\ket u + \ket d)\otimes \braket{u|d}\\
+&= \frac{1}{2} [\braket{u|u} + \braket{u | d} - \braket {d | u} - \braket{d | d}] \otimes 0\\
+&= 0 \\
+\end{align}
+$$
 ## Uncertainty principle
 ### Schwartz inequality
 $$
