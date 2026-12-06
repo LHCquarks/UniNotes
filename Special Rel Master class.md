@@ -11,4 +11,10 @@ Essentially this postulate states that:
 The speed of light (in a vacuum) is the constant $c$ in **all** inertial frames
 
 This postulate basically accepts the null result of the Michelson-Morley experiment as fact as follows its conclusions.
-## Basic boy Lorentz transform
+## Basic boy 
+Do train thought experiment with light clock to figure out that
+$$
+\begin{align}
+t_0 = \gamma t
+\end{align}
+$$
