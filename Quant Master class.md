@@ -290,18 +290,64 @@ $$
 \begin{align}
 \sigma_A^2 \sigma_B^2 &= \braket{\psi | \hat a^2 |\psi} \braket{\psi|\hat b^2 | \psi} \\
 &= \braket{\hat a \psi | \hat a \psi} \braket{\hat b \psi | \hat b \psi} \\
-& \le |\braket{\hat a \psi | \hat b \psi}|^2 \\
-& \le |\braket{\psi | \hat a \hat b | \psi}|^2
+& \ge |\braket{\hat a \psi | \hat b \psi}|^2 \\
+& \ge |\braket{\psi | \hat a \hat b | \psi}|^2 \\
+& \ge |\braket{\hat a \hat b}|^2 \\
 \end{align}
 $$
-Lets inspect this $\braket{\psi | \hat a \hat b | \psi}$ a little more. Splitting it up into it's hermitian and antihermitian parts:
+Lets inspect this $\braket{\hat a \hat b}$ a little more. Splitting it up into it's hermitian and anti hermitian parts:
 $$
 \begin{align}
-\hat a \hat b &= \frac{1}{2}[\hat a \hat b + \hat b \hat a] + \frac{1}{2}[\hat a \hat b - \hat b \hat a] \\
-&= \frac{1}{2}[\hat a \hat b + \hat b \hat a] + \frac{1}{2}[\hat a , \hat b] \\
+\hat \Lambda &= \frac{\hat \Lambda + \hat \Lambda^\dagger}{2} + \frac{\hat \Lambda  - \hat \Lambda^\dagger}{2} \\
+(\hat a \hat b)^\dagger &=  \hat b^\dagger \hat a^\dagger \\
+&= (\hat b - \braket b )^\dagger (\hat a - \braket a)^\dagger \\
+&= (\hat b^\dagger - \braket b^*) (\hat a^\dagger - \braket a^*) \\
+&= (\hat b - \braket b)(\hat a - \braket a) \\
+&= \hat b \hat a \\
+\hat a \hat b &= \frac{\hat a \hat b + \hat b \hat a}{2} + \frac{\hat a \hat b - \hat b \hat a}{2} \\
+&= \frac{\{\hat a, \hat b\}}{2} + \frac{[\hat a, \hat b]}{2}
 \end{align}
 $$
-<% tp.file.cursor(2) %>
+Thus we have:
+$$
+\begin{align}
+\sigma_A^2 \sigma_B^2 &\ge \frac{1}{4}|\braket{\{\hat a, \hat b\}} + \braket{[\hat a, \hat b]} |^2 \\
+\end{align}
+$$
+The first term is the expectation value of a hermitian matrix and thus is purely real whilst the second term is the expectation value of an anti-hermitian matrix and thus is purely imaginary leading to:
+$$
+\begin{align}
+\sigma_A^2 \sigma_B^2 &\ge \frac{1}{4} \left[\braket{\{\hat a, \hat b\}}^2 + \braket{i[\hat a, \hat b]}^2\right] \\
+&\ge \frac{1}{4} \braket{i[\hat a, \hat b]}^2 \\
+\end{align}
+$$
+finally, we realise the follwing:
+$$
+\begin{align}
+[\hat a , \hat b] &= \hat a \hat b - \hat b \hat a \\
+&= (\hat A - \braket A) (\hat B - \braket B) -  (\hat B - \braket B)(\hat A - \braket A) \\
+&= \hat A \hat B - \hat A\braket B - \braket A \hat B + \braket A \braket B - \hat B \hat A + \braket B \hat A + \braket A \hat B - \braket B \braket A \\
+&= [\hat A, \hat B] - \hat A\braket B  + \hat A \braket B - \braket A \hat B + \braket A \hat B + \braket A \braket B - \braket A \braket B \\
+&= [\hat A, \hat B] \\
+\end{align}
+$$
+Thus we arrive at the generalized uncertainty principle:
+$$
+\begin{align}
+\sigma_A^2 \sigma_B^2 \ge \frac{1}{4}\braket{i[\hat A, \hat B]}^2
+\end{align}
+$$
+### Exercises
+Prove Heisenberg's uncertainty principle:
+$$
+\begin{align}
+\sigma_x\sigma_p \ge \frac{\hbar}{2}
+\end{align}
+$$
+
+Find the wave function such that $\sigma_x\sigma_p = \frac{\hbar}{2}$:
+
+
 
 
 
