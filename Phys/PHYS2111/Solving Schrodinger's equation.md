@@ -1,3 +1,22 @@
+Start with Schrodinger's equation:
+$$
+\begin{align}
+i\hbar \frac{\partial}{\partial t} \ket{\Psi} = \hat H \ket \Psi
+\end{align}
+$$
+Because the solutions of $\Psi$ are unique if we get a solution that is the only solution. With this we will make a few assumptions and if we get a solution then we have solved it. Here are our assumptions:
+1. $\hat H$ is independent of time
+2. $\ket{\Psi}$ can be decomposed into a summation of separated wave functions that each solve Schrodinger's equation individually $\ket \Psi = \sum \phi_i(t) \ket {\psi_i}$
+With this we get:
+$$
+\begin{align}
+i\hbar \frac{\partial}{\partial t}(\phi_i(t) \ket {\psi_i}) &= \hat H \phi_i(t) \ket{\psi_i} \\
+i\hbar \frac{\partial \phi_i}{\partial t}\ket {\psi_i} &= \phi_i(t) \hat H  \ket{\psi_i} \\
+\frac{i\hbar}{\phi_i} \frac{\partial \phi_i}{\partial t}\ket {\psi_i} &= \hat H  \ket{\psi_i} \\
+\end{align}
+$$
+Thus $\ket {\psi_i}$ is an eigenvector of $\hat H$ with eigenvalue $E_i = \frac{i\hbar}{\phi_i} \frac{\partial \phi_i}{\partial t}$. Solving for $\phi_i$ gives $\phi_i(t) = e^{-iE_i t / \hbar}$. From here all that needs to be done it to find our eigenvectors $\ket {\psi_i}$, plug in our initial conditions to get $a_n$ that satisfy $\ket{\Psi(0)} = \sum_i a_i \ket {\psi_i}$ and our $E_i$s and finally use our expression for $\phi_i(t)$ to get $\ket{\Psi(t)}$.
+A nicer writeup of the method is bellow.
 ## General method
 1. Find / get given $\hat H$
 2. Find / get given $\ket {\Psi(0)}$
