@@ -24,5 +24,47 @@ t_0 = \gamma t
 $$
 ### Discuss supposed paradox
 ## Full on Lorentz transform
+### Has to be linear
 Argue that your transformation must be linear because:
-- $AB + BC = AC$ must remain true even in the new frame
+- $AB + BC = AC$ must remain true even in the new frame as $AB, BC, AC$ are geometric objects that should not depend on their coordinates
+- Our transformation must be continuous
+$$
+\begin{align}
+T(AB) + T(BC) &= T(AC) \\
+T(k\vec a) &= T(\vec a + \vec a + \dots + \vec a) \\
+&= T(\vec a) + T(\vec a) + \dots + T(\vec a) \\
+&= kT(\vec a) \\
+T\left(\frac{p}{q} \vec a\right) &= pT\left(\frac{1}{q}\vec a\right) \\
+&= \frac{q}{q}pT\left(\frac{1}{q}\vec a\right) \\
+&= \frac{p}{q} T\left(\frac{q}{q}\vec a\right) \\
+&= \frac{p}{q} T(\vec a) \\
+\end{align}
+$$
+### Apply eigenvectors
+Because it is linear and it is applying on a vector we can use the language of matrices. Postulate 2 states that there are two eigenvectors:
+$$
+\begin{align}
+\pmatrix{c \\ c} &\rightarrow \pmatrix{1 \\ 1} \\
+\pmatrix{c \\ -c} &\rightarrow \pmatrix{1 \\ -1}
+\end{align}
+$$
+We will say they have eigenvalues $\lambda_+$ and $\lambda_-$ respectively.
+
+Diagonalization states:
+$$
+\begin{align}
+\Lambda &= \pmatrix{1 & -1 \\ 1 & 1} \pmatrix{\lambda_+ & 0 \\ 0 & \lambda_-} \pmatrix{1 & 1 \\ -1 & 1} \\
+&= \pmatrix{1 & -1 \\ 1 & 1} \pmatrix{\lambda_+ & \lambda_+ \\ - \lambda_- & \lambda_-} \\
+&= \pmatrix{\lambda_+ + \lambda_- & \lambda_+ - \lambda_- \\ \lambda_+ -  \lambda_- & \lambda_+ + \lambda_-}
+\end{align}
+$$
+### Use the case we worked out before
+$$
+\begin{align}
+\pmatrix{\gamma \Delta t \\ ?} &= \Lambda \pmatrix{\Delta t \\ 0} \\
+\gamma \Delta t &= (\lambda_+ + \lambda_-) \Delta t \\
+\gamma &= \lambda_+ + \lambda_-
+\end{align}
+$$
+
+
