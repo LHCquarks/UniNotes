@@ -22,5 +22,7 @@ $$
 t_0 = \gamma t
 \end{align}
 $$
+### Discuss supposed paradox
 ## Full on Lorentz transform
-Argue that 
+Argue that your transformation must be linear because:
+- $AB + BC = AC$ must remain true even in the new frame
