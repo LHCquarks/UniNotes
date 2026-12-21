@@ -1,3 +1,7 @@
+## The state before special rel
+Consider a coil and a bar magnet moving relative to each other from the frames of:
+1. the coil
+2. the bar magnet
 ## Postulates of Special rel
 ### Postulate 1
 If $\mathcal S$ is an inertial frame and a second frame $\mathcal S'$ is moving at a constant velocity relative to $\mathcal S$ then $\mathcal S'$ is an inertial frame
