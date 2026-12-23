@@ -190,16 +190,39 @@ $$
 &= T_\beta^\alpha A_\alpha^\beta
 \end{align}
 $$
-### Raising and lowering indicies
-Assume there is some tensor $\eta_{\mu \nu}$ such that $X_\mu = \eta_{\mu \nu}X^\nu$. Lets find what this $\eta$ must be:
+### Raising and lowering indices
+We will start by establishing a way to measure the "distance" between two events in spacetime. This distance should be invariant under a Lorentz transformation so that it is constant for all observers and should follow the usual notions of a metric.
+
+The simplest candidate for this is just using the time elapsed for an observer who when directly between the two events, the rest time / proper time $\tau$. 
+
+Now using the Lorentz transformation, if we have the displacement vector between the events in a particular reference frame then:
 $$
 \begin{align}
-\tilde X_\mu \tilde X^\mu &= \tilde \eta_{\mu\nu} \tilde X^\nu \tilde X^\mu \\
-&= \Lambda_\mu^\alpha \eta_{\alpha \nu}X^\nu M_\beta^\mu X^\beta \\
-&= (\Lambda_\mu^\alpha M_\beta^\mu)\eta_{\alpha \nu}X^\nu  X^\beta \\
-&= (\delta_\beta^\alpha)\eta_{\alpha \nu}X^\nu  X^\beta \\
-&= \eta_{\alpha \nu}X^\nu  X^\alpha \\
-
+\pmatrix{\tau \\ 0} &= \gamma \pmatrix{1 & -\beta \\ - \beta & 1} \pmatrix{c\Delta t \\ \Delta x} \\
+0 &=  \gamma [\Delta x - c\beta \Delta t] \\
+\Delta x &= c\beta \Delta t \\
+\tau &= \gamma[c\Delta t - \beta \Delta x] \\
+&= \frac{c\Delta t - \frac{\Delta x^2}{c\Delta t}}{\sqrt{1 - \frac{\Delta x^2}{c^2\Delta t^2}}} \\
+&= \frac{c^2\Delta t^2 - \Delta x^2}{\sqrt{c^2\Delta t^2 - \Delta x^2}} \\
+&= \sqrt{c^2 \Delta t^2 - \Delta x^2}
 \end{align}
 $$
-<% tp.file.cursor(2) %>
+But we also want the dot product to give the square of this metric thus:
+$$
+\begin{align}
+X_\mu X^\mu &= c^2 \Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2
+\end{align}
+$$
+the only problem is what is $X_\mu$? Assume there is some tensor that takes $X^\mu$ to $X_\mu$ and call it "the metric tensor" $\eta$:
+$$
+\begin{align}
+X_\mu X^\mu &= \eta_{\mu\nu}X^\nu X^\mu \\
+X^0X^0 - X^1X^1 - X^2X^2 - X^3X^3  &= \eta_{\mu\nu}X^\nu X^\mu
+\end{align}
+$$
+The object that achives this is:
+$$
+\begin{align}
+\eta = \pmatrix{1 & 0 & 0 &0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & -1& 0  \\ 0 & 0 & 0 & -1}
+\end{align}
+$$
