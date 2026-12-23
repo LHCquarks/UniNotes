@@ -66,5 +66,47 @@ $$
 \gamma &= \lambda_+ + \lambda_-
 \end{align}
 $$
+...
+## Super secret tensor masterclass
+### Definition
+"A tensor is an index-able object that transforms like a tensor"
+### Case study
+take normal euclidean 3-space and apply a simple scaling transform by 
+$$
+\begin{align}
+e_1 &\rightarrow \tilde e_1 = 2e_1 \\
+e_2 &\rightarrow \tilde e_2 = e_2 \\
+e_3 &\rightarrow \tilde e_3 = \frac{1}{2}e_3 \\
+\end{align}
+$$
+How does a normal position vector change? Writing the components of our vector $X$ as $X^1, X^2, X^3$ respectively we get:
+$$
+\begin{align}
+X^1e_1 + X^2 e_2 + X^3e_3  &= \tilde X^1 \tilde e_1 + \tilde X^2 \tilde e_2 + \tilde X^3 \tilde e_3 \\
+X^1 e_1 + X^2e_2 + X^3 e_3 &= 2\tilde X^1e_1 + \tilde X^2 e_2 + \frac{1}{2}\tilde X^3 e_3 \\
+\tilde X^1 &= \frac{1}{2}X^1 \\
+\tilde X^2 &= X^2 \\
+\tilde X^3 &= 2X^3 \\
+\end{align}
+$$
+This is interesting as we have already discussed an object that transforms differently (the basis vectors). These two ways of transforming will form the basis of our discussion of tensors.
 
+Further, we can look at the duel space and realize that basis transforms like our vector $X$ as:
+$$
+\begin{align}
+e^je_k &= \delta_{jk} \\
+\tilde e^j\tilde e_1 &= \delta_{j1} \\
+\tilde e^j 2e_1 &= \delta_{j1} \\
+\implies \tilde e^j &= \frac{1}{2}\delta_{j1}
 
+\end{align}
+$$
+<% tp.file.cursor(2) %>
+### General Tensor and Transformations
+By definition a tensor is a mathematical object that can be indexed by a basis $e_i$. We can write the components of each object with indicies in either the super script, subscript or both:
+$$
+\begin{align}
+T = \sum_{\mu, \nu, \alpha, \beta} T_\alpha^{\mu \nu \beta} e_\mu e_\nu e^\alpha e_\beta
+\end{align}
+$$
+The
