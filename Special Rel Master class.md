@@ -198,10 +198,10 @@ The simplest candidate for this is just using the time elapsed for an observer w
 Now using the Lorentz transformation, if we have the displacement vector between the events in a particular reference frame then:
 $$
 \begin{align}
-\pmatrix{\tau \\ 0} &= \gamma \pmatrix{1 & -\beta \\ - \beta & 1} \pmatrix{c\Delta t \\ \Delta x} \\
+\pmatrix{c\tau \\ 0} &= \gamma \pmatrix{1 & -\beta \\ - \beta & 1} \pmatrix{c\Delta t \\ \Delta x} \\
 0 &=  \gamma [\Delta x - c\beta \Delta t] \\
 \Delta x &= c\beta \Delta t \\
-\tau &= \gamma[c\Delta t - \beta \Delta x] \\
+c\tau &= \gamma[c\Delta t - \beta \Delta x] \\
 &= \frac{c\Delta t - \frac{\Delta x^2}{c\Delta t}}{\sqrt{1 - \frac{\Delta x^2}{c^2\Delta t^2}}} \\
 &= \frac{c^2\Delta t^2 - \Delta x^2}{\sqrt{c^2\Delta t^2 - \Delta x^2}} \\
 &= \sqrt{c^2 \Delta t^2 - \Delta x^2}
@@ -220,9 +220,58 @@ X_\mu X^\mu &= \eta_{\mu\nu}X^\nu X^\mu \\
 X^0X^0 - X^1X^1 - X^2X^2 - X^3X^3  &= \eta_{\mu\nu}X^\nu X^\mu
 \end{align}
 $$
-The object that achives this is:
+The object that achieves this is:
 $$
 \begin{align}
 \eta = \pmatrix{1 & 0 & 0 &0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & -1& 0  \\ 0 & 0 & 0 & -1}
 \end{align}
 $$
+## 4-Vectors
+A 4-vector is a 4 dimensional vector that transforms via a Lorentz transform. For instance, an events space-time position is a 4-vector $X^\mu$ but a vector formed from components of the for vectors $A^\mu, B^\nu, C^\rho, D^\sigma$ like so $E^\mu = (A^0, B^1, C^2, D^3)$ is not a 4-vector.
+### Finding a 4-vector
+Something is a 4-vector if the inner product of it and a known 4-vector remains constant under a Lorentz transform:
+$$
+\begin{align}
+K^\nu &= (c\omega, k_1, k_2, k_3) \\
+K_\nu X^\nu &= constant
+\end{align}
+$$
+because a scalar field's value should be constant at a specific event point in space.
+### 4-Velocity
+Take our 4-displacement $X^\mu$ and lets make a new velocity out of it by differentiating. We can not differentiate wrt time as that would be $\frac{dX^\mu}{d X^0}$ which is not a 4-vector hence we differentiate to the invariant $\tau$ instead:
+$$
+\begin{align}
+U^\mu &= \frac{d X^\mu}{d\tau}  \\
+&= \left(c \frac{dt}{d\tau}, \frac{dx}{dt}\frac{dt}{d\tau}, \frac{dy}{dt}\frac{dt}{d\tau}, \frac{dz}{dt}\frac{dt}{d\tau} \right) \\
+&= \left(c \frac{dt}{d\tau}, v_x\frac{dt}{d\tau}, v_y\frac{dt}{d\tau}, v_z\frac{dt}{d\tau} \right) \\
+\end{align}
+$$
+Now we just need to find $\frac{dt}{d\tau}$ like so:
+$$
+\begin{align}
+c^2(d\tau)^2 &= c^2 (dt)^2 - (dx)^2 - (dy)^2 - (dz)^2 \\
+c^2\left(\frac{d\tau}{dt}\right)^2 &= c^2 \left(\frac{dt}{dt}\right)^2- \left(\frac{dx}{dt}\right)^2 - \left(\frac{dy}{dt}\right)^2 - \left(\frac{dz}{dt}\right)^2 \\
+c^2\left(\frac{d\tau}{dt}\right)^2 &= c^2 - v_x^2 - v_y^2 - v_z^2 \\
+\frac{d\tau}{dt} &= \sqrt{1 - \beta^2} \\
+\frac{dt}{d\tau} &= \gamma \\
+\end{align}
+$$
+Thus:
+$$
+\begin{align}
+U^\mu &= \gamma (c,\vec v)
+\end{align}
+$$
+### 4-Momentum
+To get to momentum we use the normal 3-vector relation $\vec p = m\vec v$  and replace everything with 4-vectors to get:
+$$
+\begin{align}
+P^\mu &= m U^\mu \\
+&= (m \gamma c, \gamma \vec p)
+\end{align}
+$$
+where $m$ is the "rest mass" of the particle. 
+
+If the particle is not moving then this becomes $P^\mu = (mc, \vec 0)$. 
+
+The 
