@@ -91,6 +91,15 @@ X^1 e_1 + X^2e_2 + X^3 e_3 &= 2\tilde X^1e_1 + \tilde X^2 e_2 + \frac{1}{2}\tild
 $$
 This is interesting as we have already discussed an object that transforms differently (the basis vectors). These two ways of transforming will form the basis of our discussion of tensors.
 ### General Tensor and Transformations
+A tensor is an object that lives in a *finite* product of *finite* dimensional vector spaces. Tensor algebra often revolves around studying how the elements of these tensors transform between different basis representations.
+
+Say we have a 
+
+
+
+
+
+
 By definition a tensor is a mathematical object that can be indexed by a basis $e_i$ and it's duel $e^i$. We can then write our tensor as:
 $$
 \begin{align}
@@ -102,7 +111,11 @@ $$
 \begin{align}
 \tilde e_\mu &= \Lambda e_\mu \\
 \sum_{\mu, \  \dots} T^{\mu \ \dots}_{\dots} (e_\mu \otimes \dots) &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} (\tilde e_\mu \otimes \dots) \\
-\sum_{\dots} \sum_\mu T^{\mu \ \dots}_{\dots} (e_\mu \otimes \dots) &= \sum_{\dots} \sum_\mu \tilde T^{\mu \ \dots}_{\dots} ( \Lambda e_\mu \otimes \dots) \\
+ &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} ( \Lambda e_\mu \otimes \dots) \\
+ &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} \left( \sum_\rho \Lambda^\rho_\mu e_\rho \otimes \dots\right) \\
+ &= \sum_{\mu, \  \dots}\sum_\rho \Lambda_\mu^\rho\tilde T^{\mu \ \dots}_{\dots} \left( e_\rho \otimes \dots\right) \\
+ &= \sum_{\rho, \  \dots}\left(\sum_\mu \Lambda_\mu^\rho\tilde T^{\mu \ \dots}_{\dots}\right) \left( e_\rho \otimes \dots\right) \\
+ &= \sum_{\rho, \  \dots}\left(\Lambda \tilde T\right)^\rho \left( e_\rho \otimes \dots\right) \\
 \end{align}
 $$
-<% tp.file.cursor(2) %>
+Thus $T = \Lambda \tilde T$ and so $\tilde T = \Lambda^{-1} T$.
