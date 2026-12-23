@@ -144,35 +144,13 @@ $$
 T^{\alpha_1 \alpha_2 \dots}_{\beta_1 \beta_2 \dots} &= \sum_{\mu, \nu} \tilde T^{\mu_1 \mu_2 \dots}_{\nu_1 \nu_2 \dots} \Lambda^{\alpha_1}_{\mu_1} \Lambda^{\alpha_2}_{\mu_2} \dots M^{\nu_1}_{\beta_1} M^{\nu_2}_{\beta_2} \dots \\
 \end{align}
 $$
-<% tp.file.cursor(2) %>
-
-
-
-
-
-
-
-
-
-
-
-
-By definition a tensor is a mathematical object that can be indexed by a basis $e_i$ and it's duel $e^i$. We can then write our tensor as:
+Multiplying both sides by $M^{\rho_1}_{\alpha_1}M^{\rho_2}_{\alpha_2} \dots \Lambda^{\beta_1}_{\sigma_1}\Lambda^{\beta_2}_{\sigma_2} \dots$ and summing over $\alpha, \beta$ we get:
 $$
 \begin{align}
-T = \sum_{\mu, \nu, \alpha, \beta} T_\alpha^{\mu \nu \beta} (e_\mu \otimes e_\nu \otimes  e^\alpha \otimes e_\beta)
+\sum_{\alpha, \beta} M^{\rho_1}_{\alpha_1}M^{\rho_2}_{\alpha_2} \dots \Lambda^{\beta_1}_{\sigma_1}\Lambda^{\beta_2}_{\sigma_2} \dots T^{\alpha_1\alpha_2\dots}_{\beta_1\beta_2\dots} &= \sum_{\alpha, \beta,\mu,\nu} \tilde T^{\mu_1 \mu_2 \dots}_{\nu_1 \nu_2 \dots} \Lambda^{\alpha_1}_{\mu_1} M^{\rho_1}_{\alpha_1} \Lambda^{\alpha_2}_{\mu_2} M^{\rho_2}_{\alpha_2} \dots M^{\nu_1}_{\beta_1} \Lambda^{\beta_1}_{\sigma_1} M^{\nu_2}_{\beta_2} \Lambda^{\beta_2}_{\sigma_2}\dots \\
+&= \sum_{\mu,\nu} \tilde T^{\mu_1 \mu_2 \dots}_{\nu_1 \nu_2 \dots} \delta_{\mu_1\rho_1} \delta_{\mu_2\rho_2} \dots \delta_{\nu_1\sigma_1} \delta_{\nu_1\sigma_1}\dots \\
+&= \tilde T^{\rho_1 \rho_2 \dots}_{\sigma_1 \sigma_2 \dots}  \\
 \end{align}
 $$
-Lets now apply a general transformation $\Lambda$ to our basis $e_\mu$ giving us:
-$$
-\begin{align}
-\tilde e_\mu &= \Lambda e_\mu \\
-\sum_{\mu, \  \dots} T^{\mu \ \dots}_{\dots} (e_\mu \otimes \dots) &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} (\tilde e_\mu \otimes \dots) \\
- &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} ( \Lambda e_\mu \otimes \dots) \\
- &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} \left( \sum_\rho \Lambda^\rho_\mu e_\rho \otimes \dots\right) \\
- &= \sum_{\mu, \  \dots}\sum_\rho \Lambda_\mu^\rho\tilde T^{\mu \ \dots}_{\dots} \left( e_\rho \otimes \dots\right) \\
- &= \sum_{\rho, \  \dots}\left(\sum_\mu \Lambda_\mu^\rho\tilde T^{\mu \ \dots}_{\dots}\right) \left( e_\rho \otimes \dots\right) \\
- &= \sum_{\rho, \  \dots}\left(\Lambda \tilde T\right)^\rho \left( e_\rho \otimes \dots\right) \\
-\end{align}
-$$
-Thus $T = \Lambda \tilde T$ and so $\tilde T = \Lambda^{-1} T$.
+Wow. This means that when we want to transform a tensor we simply need to multiply the upper indexes by $M$ and multiply the lower indexes by $\Lambda$.
+### Examples
