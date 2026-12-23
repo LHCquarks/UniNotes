@@ -90,23 +90,21 @@ X^1 e_1 + X^2e_2 + X^3 e_3 &= 2\tilde X^1e_1 + \tilde X^2 e_2 + \frac{1}{2}\tild
 \end{align}
 $$
 This is interesting as we have already discussed an object that transforms differently (the basis vectors). These two ways of transforming will form the basis of our discussion of tensors.
-
-Further, we can look at the duel space and realize that basis transforms like our vector $X$ as:
+### General Tensor and Transformations
+By definition a tensor is a mathematical object that can be indexed by a basis $e_i$ and it's duel $e^i$. We can then write our tensor as:
 $$
 \begin{align}
-e^je_k &= \delta_{jk} \\
-\tilde e^j\tilde e_1 &= \delta_{j1} \\
-\tilde e^j 2e_1 &= \delta_{j1} \\
-\implies \tilde e^j &= \frac{1}{2}\delta_{j1}
+T = \sum_{\mu, \nu, \alpha, \beta} T_\alpha^{\mu \nu \beta} (e_\mu \otimes e_\nu \otimes  e^\alpha \otimes e_\beta)
+\end{align}
+$$
+Lets now apply a general transformation $\Lambda$ to our basis $e_\mu$ giving us:
+$$
+\begin{align}
+\tilde e_\mu &= \Lambda e_\mu \\
+\sum_{\mu, \  \dots} T^{\mu \ \dots}_{\dots} (e_\mu \otimes \dots) &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} (\tilde e_\mu \otimes \dots) \\
+\sum_{\mu, \  \dots} T^{\mu \ \dots}_{\dots} (e_\mu \otimes \dots) &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} ( \Lambda e_\mu \otimes \dots) \\
+
 
 \end{align}
 $$
 <% tp.file.cursor(2) %>
-### General Tensor and Transformations
-By definition a tensor is a mathematical object that can be indexed by a basis $e_i$. We can write the components of each object with indicies in either the super script, subscript or both:
-$$
-\begin{align}
-T = \sum_{\mu, \nu, \alpha, \beta} T_\alpha^{\mu \nu \beta} e_\mu e_\nu e^\alpha e_\beta
-\end{align}
-$$
-The
