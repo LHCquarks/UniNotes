@@ -91,9 +91,32 @@ X^1 e_1 + X^2e_2 + X^3 e_3 &= 2\tilde X^1e_1 + \tilde X^2 e_2 + \frac{1}{2}\tild
 $$
 This is interesting as we have already discussed an object that transforms differently (the basis vectors). These two ways of transforming will form the basis of our discussion of tensors.
 ### General Tensor and Transformations
-A tensor is an object that lives in a *finite* product of *finite* dimensional vector spaces. Tensor algebra often revolves around studying how the elements of these tensors transform between different basis representations.
+A tensor is an object that lives in a *finite* product of *finite* dimensional vector spaces ($V \otimes W \otimes \dots \otimes U)$. The "rank" of a tensor is how many vector spaces make up the combined vector space it lives in.
 
-Say we have a 
+Tensor algebra often revolves around studying how the elements of these tensors transform between different basis. We will focus on the situation where all the vector spaces that make up our tensors are $\mathbb R^4$.
+
+Take two basis for $\mathbb R^4$, $\{e_0, e_1, e_2, e_3\}$ and $\{\tilde e_0, \tilde e_1, \tilde e_2, \tilde e_3\}$ and also take their corrisponding duel basis $\{e^0, e^1, e^2, e^3\}$ and $\{\tilde e^0, \tilde e^1, \tilde e^2, \tilde e^3\}$. Now, we will consider how the representations of $T$ varies between these two basis and their corrisponding duel basis.
+
+The tensor $T$ can be generally written as:
+$$
+\begin{align}
+T = \sum_{\mu_1, \mu_2, \dots} \sum_{\nu_1, \nu_2, \dots} T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} (e_{\mu_1} \otimes e_{\mu_2} \otimes \dots \otimes e^{\nu_1} \otimes e^{\nu_2} \otimes \dots) \\
+T = \sum_{\mu_1, \mu_2, \dots} \sum_{\nu_1, \nu_2, \dots} \tilde T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} (\tilde e_{\mu_1} \otimes \tilde e_{\mu_2} \otimes \dots \otimes \tilde e^{\nu_1} \otimes \tilde e^{\nu_2} \otimes \dots) \\
+\end{align}
+$$
+If we have the relation
+$$
+\begin{align}
+\tilde e_\mu &= \Lambda e_\mu \\
+\end{align}
+$$
+Then expanding $\Lambda$ in terms of $e_\mu$ we have $\Lambda = $
+
+
+
+
+
+
 
 
 
