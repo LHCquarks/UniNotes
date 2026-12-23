@@ -110,8 +110,20 @@ $$
 \tilde e_\mu &= \Lambda e_\mu \\
 \end{align}
 $$
-Then expanding $\Lambda$ in terms of $e_\mu$ we have $\Lambda = $
-
+Then expanding $\Lambda$ in terms of $e_\mu$ we get:
+$$
+\begin{align}
+\tilde e_\mu = \sum_{\nu}\Lambda_\mu^\nu e_\nu
+\end{align}
+$$
+thus we have
+$$
+\begin{align}
+\sum_{\mu,\nu} T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} (e_{\mu_1} \otimes e_{\mu_2} \otimes \dots \otimes e^{\nu_1} \otimes e^{\nu_2} \otimes \dots) &= \sum_{\mu, \nu} \tilde T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} (\tilde e_{\mu_1} \otimes \tilde e_{\mu_2} \otimes \dots \otimes \tilde e^{\nu_1} \otimes \tilde e^{\nu_2} \otimes \dots) \\
+&= 
+\end{align}
+$$
+<% tp.file.cursor(2) %>
 
 
 
