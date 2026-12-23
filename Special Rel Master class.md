@@ -103,9 +103,6 @@ $$
 \tilde e_\mu &= \Lambda e_\mu \\
 \sum_{\mu, \  \dots} T^{\mu \ \dots}_{\dots} (e_\mu \otimes \dots) &= \sum_{\mu, \  \dots} \tilde T^{\mu \ \dots}_{\dots} (\tilde e_\mu \otimes \dots) \\
 \sum_{\dots} \sum_\mu T^{\mu \ \dots}_{\dots} (e_\mu \otimes \dots) &= \sum_{\dots} \sum_\mu \tilde T^{\mu \ \dots}_{\dots} ( \Lambda e_\mu \otimes \dots) \\
-\sum
-
-
 \end{align}
 $$
 <% tp.file.cursor(2) %>
