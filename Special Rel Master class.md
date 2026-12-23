@@ -162,10 +162,11 @@ $$
 \sum_\mu T^{\mu \sigma}_{\rho} A^{\lambda \nu}_{\mu} \rightarrow T^{\mu \sigma}_\rho A^{\lambda \nu}_\mu
 \end{align}
 $$
+Indexes that are summed over are often called "summation indices" or "dummy indices".
 ### Examples
 1. Write $A B v$ is tensor notation where $A, B$ are matrices and $v$ is a vector
 2. Write $\nabla \cdot \vec A$  in tensor notation
-### Exersise
+### Exercise
 It is given that the EM field tensor is given by:
 $$
 \begin{align}
@@ -178,3 +179,12 @@ Let there be an infinite coaxial cable running along the x-axis with an inner ra
 2. Find $F^{\mu \nu}$ in a frame moving at velocity $u$ relative to the lab frame
 3. Find the velocity $u$ such that the observed $B$-field is zero and from there find $E$
 ### Invariants
+In physics we love invariants like conservation on energy ect and thus it is worth mentioning what invariants look like and how we can make them. Whist the tensors themselves are always invariant under changes of basis their elements are not and these components are what we mean when we refer to invariant.
+
+An invariant tensor is one which has no non-dummy index. Under a transform, as can be seen, the object does not change as the covariant and contra-variant Lorentz transform cancels:
+$$
+\begin{align}
+\tilde T^\mu_\nu \tilde A^{\nu}_\mu &= M_\alpha^\mu \Lambda_\nu^\beta T^\alpha_\beta
+\end{align}
+$$
+<% tp.file.cursor(2) %>
