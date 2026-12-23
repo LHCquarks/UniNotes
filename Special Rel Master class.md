@@ -191,3 +191,15 @@ $$
 \end{align}
 $$
 ### Raising and lowering indicies
+Assume there is some tensor $\eta_{\mu \nu}$ such that $X_\mu = \eta_{\mu \nu}X^\nu$. Lets find what this $\eta$ must be:
+$$
+\begin{align}
+\tilde X_\mu \tilde X^\mu &= \tilde \eta_{\mu\nu} \tilde X^\nu \tilde X^\mu \\
+&= \Lambda_\mu^\alpha \eta_{\alpha \nu}X^\nu M_\beta^\mu X^\beta \\
+&= (\Lambda_\mu^\alpha M_\beta^\mu)\eta_{\alpha \nu}X^\nu  X^\beta \\
+&= (\delta_\beta^\alpha)\eta_{\alpha \nu}X^\nu  X^\beta \\
+&= \eta_{\alpha \nu}X^\nu  X^\alpha \\
+
+\end{align}
+$$
+<% tp.file.cursor(2) %>
