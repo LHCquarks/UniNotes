@@ -116,14 +116,36 @@ $$
 \tilde e_\mu = \sum_{\nu}\Lambda_\mu^\nu e_\nu
 \end{align}
 $$
+We will also inspect how the duels transform. Say that the duals transform with $\tilde e^\nu = \sum_\rho M_\rho^\nu  e^\rho$:
+$$
+\begin{align}
+\tilde e^\nu \tilde e_\mu &= \delta_{\mu \nu} \\
+\sum_\alpha M_\alpha^\nu e^\alpha \left(\sum_\beta \Lambda_\mu^\beta e_\beta\right) &= \\
+\sum_{\alpha,\beta} M_\alpha^\nu \Lambda_\mu^\beta e^\alpha e_\beta &= \\
+\sum_{\alpha,\beta} M_\alpha^\nu \Lambda_\mu^\beta \delta_{\alpha\beta} &= \\
+\sum_{\alpha} M_\alpha^\nu \Lambda_\mu^\alpha  &= \\
+(M\Lambda)^\nu_\mu  &= \delta_{\mu\nu}\\
+\implies M\Lambda &= I \\
+\implies M &= \Lambda^{-1}
+\end{align}
+$$
 thus we have
 $$
 \begin{align}
-\sum_{\mu,\nu} T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} (e_{\mu_1} \otimes e_{\mu_2} \otimes \dots \otimes e^{\nu_1} \otimes e^{\nu_2} \otimes \dots) &= \sum_{\mu, \nu} \tilde T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} (\tilde e_{\mu_1} \otimes \tilde e_{\mu_2} \otimes \dots \otimes \tilde e^{\nu_1} \otimes \tilde e^{\nu_2} \otimes \dots) \\
-&= 
+&\ \ \ \ \ \ \ \  \ \sum_{\mu, \nu} \tilde T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} (\tilde e_{\mu_1} \otimes \tilde e_{\mu_2} \otimes \dots \otimes \tilde e^{\nu_1} \otimes \tilde e^{\nu_2} \otimes \dots) \\
+&= \sum_{\mu, \nu} \tilde T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} \left(\sum_{\alpha_1} \Lambda_{\mu_1}^{\alpha_1}e_{\alpha_1} \otimes \sum_{\alpha_2} \Lambda_{\mu_2}^{\alpha_2} e_{\alpha_2} \otimes \dots \otimes \sum_{\beta_1} M_{\beta_1}^{\nu_1} e^{\beta_1} \otimes \sum_{\beta_2} M_{\beta_2}^{\nu_2} e^{\beta_2} \otimes \dots\right) \\
+&= \sum_{\mu, \nu} \tilde T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots}\sum_{\alpha,\beta} \Lambda^{\alpha_1}_{\mu_1}\Lambda_{\mu_2}^{\alpha_2}\dots M_{\beta_1}^{\nu_1} M_{\beta_2}^{\nu_2}\dots \left(e_{\alpha_1} \otimes e_{\alpha_2} \otimes \dots \otimes e^{\beta_1} \otimes e^{\beta_2} \otimes \dots\right) \\
+&= \sum_{\alpha,\beta} \left(\sum_{\mu, \nu} \tilde T^{\mu_1\mu_2\dots}_{\nu_1\nu_2\dots} \Lambda^{\alpha_1}_{\mu_1}\Lambda_{\mu_2}^{\alpha_2}\dots M_{\beta_1}^{\nu_1} M_{\beta_2}^{\nu_2}\dots\right) \left(e_{\alpha_1} \otimes e_{\alpha_2} \otimes \dots \otimes e^{\beta_1} \otimes e^{\beta_2} \otimes \dots\right) \\
+\end{align}
+$$
+Comparing this to our original expansion in $e_{\mu_k}$ we get that our components transform like:
+$$
+\begin{align}
+T^{\alpha_1 \alpha_2 \dots}_{\beta_1 \beta_2 \dots} &= \sum_{\mu, \nu} \tilde T^{\mu_1 \mu_2 \dots}_{\nu_1 \nu_2 \dots} \Lambda^{\alpha_1}_{\mu_1} \Lambda^{\alpha_2}_{\mu_2} \dots M^{\nu_1}_{\beta_1} M^{\nu_2}_{\beta_2} \dots \\
 \end{align}
 $$
 <% tp.file.cursor(2) %>
+
 
 
 
