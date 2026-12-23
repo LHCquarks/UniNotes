@@ -163,4 +163,18 @@ $$
 \end{align}
 $$
 ### Examples
-Consider 
+1. Write $A B v$ is tensor notation where $A, B$ are matrices and $v$ is a vector
+2. Write $\nabla \cdot \vec A$  in tensor notation
+### Exersise
+It is given that the EM field tensor is given by:
+$$
+\begin{align}
+F^{\mu \nu} = \pmatrix{0 & E_x/c & E_y / c & E_z / c \\ -E_x / c & 0 & B_z & -B_y \\ -E_y/c & -B_z & 0 & B_x \\ -E_z / c & B_y & -B_x & 0}
+\end{align}
+$$
+Let there be an infinite coaxial cable running along the x-axis with an inner radius of $a$ and an outer radius of $b$. Let the voltage difference across the cable be $V$ and the current it's carrying be $I$ in the lab frame.
+
+1. Find $E$ and $B$
+2. Find $F^{\mu \nu}$ in a frame moving at velocity $u$ relative to the lab frame
+3. Find the velocity $u$ such that the observed $B$-field is zero and from there find $E$
+### Invariants
