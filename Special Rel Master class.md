@@ -153,4 +153,14 @@ $$
 \end{align}
 $$
 Wow. This means that when we want to transform a tensor we simply need to multiply the upper indexes by $M$ and multiply the lower indexes by $\Lambda$.
+### Summery
+A tensor is an object that transforms like a tensor, that transformation depends on the application and for special relativity is the Lorentz transform. Further, there are two types of indexes for a tensor which tell us whether that particular index uses the normal basis or the dual basis. The top index is called contra-variant because it transforms opposite to the basis vectors ($\Lambda^{-1}$) and the bottom index is called co-variant because it transforms in the same way as the basis vectors ($\Lambda$).
+### Einstein notation
+We will often see the pattern of a covariant and contra-variant index using the same variable being summed over, in this case we can just drop the summation sign as it is implicit under Einstein notation:
+$$
+\begin{align}
+\sum_\mu T^{\mu \sigma}_{\rho} A^{\lambda \nu}_{\mu} \rightarrow T^{\mu \sigma}_\rho A^{\lambda \nu}_\mu
+\end{align}
+$$
 ### Examples
+Consider 
