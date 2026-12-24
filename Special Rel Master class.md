@@ -70,6 +70,13 @@ $$
 ## Super secret tensor masterclass
 ### Definition
 "A tensor is an index-able object that transforms like a tensor"
+
+A tensor is an object that lives in a vector space that is the tensor product of a bunch of other vector spaces and their duals ($V \otimes W^* \otimes \dots \otimes$ U). The rank of a tensor is how many vector spaces that make up the combined vector space.
+
+The tensors themselves are independent of basis however, 
+
+### Tensors as index-able objects
+A tensor is an object that has 
 ### Case study
 take normal euclidean 3-space and apply a simple scaling transform by 
 $$
@@ -91,7 +98,6 @@ X^1 e_1 + X^2e_2 + X^3 e_3 &= 2\tilde X^1e_1 + \tilde X^2 e_2 + \frac{1}{2}\tild
 $$
 This is interesting as we have already discussed an object that transforms differently (the basis vectors). These two ways of transforming will form the basis of our discussion of tensors.
 ### General Tensor and Transformations
-A tensor is an object that lives in a *finite* product of *finite* dimensional vector spaces ($V \otimes W \otimes \dots \otimes U)$. The "rank" of a tensor is how many vector spaces make up the combined vector space it lives in.
 
 Tensor algebra often revolves around studying how the elements of these tensors transform between different basis. We will focus on the situation where all the vector spaces that make up our tensors are $\mathbb R^4$.
 
@@ -272,6 +278,14 @@ P^\mu &= m U^\mu \\
 $$
 where $m$ is the "rest mass" of the particle. 
 
-If the particle is not moving then this becomes $P^\mu = (mc, \vec 0)$. 
+Now, you will have to take my word for this because the derivation requires Lagrangian mechanics but the first term is the energy of the particle divided by $c$: $P^\mu = (E / c, \gamma \vec p)$.
 
-The 
+We can now see that in the rest frame we have $E = mc^2$. Further, we have the relation:
+$$
+\begin{align}
+\tilde P_\mu \tilde P^\mu &= P_\mu P^\mu \\
+(mc, \vec 0)_\mu (mc, \vec 0)^\mu &= (E / c, \gamma \vec p)_\mu(E/c, \gamma \vec p)^\mu \\
+m^2 c^2 &= E^2 / c^2 - \gamma^2 p^2 \\
+E^2 &=  m^2 c^4 + \gamma^2 c^2 p^2
+\end{align}
+$$
