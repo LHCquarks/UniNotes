@@ -72,11 +72,51 @@ $$
 "A tensor is an index-able object that transforms like a tensor"
 
 A tensor is an object that lives in a vector space that is the tensor product of a bunch of other vector spaces and their duals ($V \otimes W^* \otimes \dots \otimes$ U). The rank of a tensor is how many vector spaces that make up the combined vector space.
-
-The tensors themselves are independent of basis however, 
-
 ### Tensors as index-able objects
-A tensor is an object that has 
+Tensors themselves are independent of basis however, they are almost always expressed in a basis and thus tensor algebra almost always revolves around the analysis of the components of these tensors in different basis.
+
+Say we have a tensor $T \in A \otimes B \otimes \dots$ (no dual spaces for now) and each of the mentioned vector spaces has a basis $\{a_1, \dots \}, \{b_1, \dots \}, \dots$ then we can write our tensor in terms of this basis as:
+$$
+\begin{align}
+T &= \sum_{\alpha, \beta, \dots} T^{\alpha \beta \dots} (a_\alpha \otimes b_\beta \otimes \dots)
+\end{align}
+$$
+Whist we can write out our tensors fully we very rarely do and instead we focus on how we can express the components of our tensors in terms of the components of other tensors in the same basis.
+
+When basis is of the dual vector space we instead write the index of the tensor as a subscript whist we write the index of the dual basis vector in the superscript.
+#### Einstein notation
+We will often see the pattern of an upper and lower index using the same variable being summed over, in this case we can just drop the summation sign as it is implicit under Einstein notation:
+$$
+\begin{align}
+\sum_\mu T^{\mu \sigma}_{\rho} A^{\lambda \nu}_{\mu} \rightarrow T^{\mu \sigma}_\rho A^{\lambda \nu}_\mu
+\end{align}
+$$
+Indexes that are summed over are often called "summation indices" or "dummy indices".
+#### Examples
+##### Multipole example
+When doing some electrodynamics I needed to simplify the integral:
+$$
+\begin{align}
+\int_{\mathbb R^3} \dot J(\vec r', t_c) (\vec r' \cdot \hat n) d^3r'
+\end{align}
+$$
+where:
+- $J$ was the current density (a vector)
+- $\hat n$ was a unit vector pointing from the origin to the observer
+
+To do this I defined the tensor
+$$
+\begin{align}
+I_{i}^{j}(t) &= \int_{\mathbb R^3} r_i'J^j(\vec r', t) d^3r' \\
+\end{align}
+$$
+and thus our our integral became
+$$
+\begin{align}
+\left(\int_{\mathbb R^3} \dot J(\vec r', t_c) (\vec r' \cdot \hat n) d^3r'\right)^j &= \sum_{i}\hat n_i\dot I_{ij}(t_c)
+\end{align}
+$$
+
 ### Case study
 take normal euclidean 3-space and apply a simple scaling transform by 
 $$
