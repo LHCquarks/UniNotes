@@ -98,8 +98,8 @@ Indexes that are summed over are often called "summation indices" or "dummy indi
 1. Write $A B v$ is tensor notation where $A, B$ are matrices and $v$ is a vector
 2. Write $\nabla \cdot \vec A$  in tensor notation
 3. Write $\vec a \times \vec b$ in tensor notation
-#### Exercise
-
+#### Exercises
+1. Write the $\text{Tr}(A)$ in tensor notation
 ### Transforming tensors
 #### Case study
 take normal euclidean 3-space and apply a simple scaling transform by 
