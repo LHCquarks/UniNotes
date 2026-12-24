@@ -93,29 +93,6 @@ $$
 $$
 Indexes that are summed over are often called "summation indices" or "dummy indices".
 #### Examples
-##### Multipole example
-When doing some electrodynamics I needed to simplify the integral:
-$$
-\begin{align}
-\int_{\mathbb R^3} \dot J(\vec r', t_c) (\vec r' \cdot \hat n) d^3r'
-\end{align}
-$$
-where:
-- $J$ was the current density (a vector)
-- $\hat n$ was a unit vector pointing from the origin to the observer
-
-To do this I defined the tensor
-$$
-\begin{align}
-I_{i}^{j}(t) &= \int_{\mathbb R^3} r_i'J^j(\vec r', t) d^3r' \\
-\end{align}
-$$
-and thus our our integral became
-$$
-\begin{align}
-\left(\int_{\mathbb R^3} \dot J(\vec r', t_c) (\vec r' \cdot \hat n) d^3r'\right)^j &= \sum_{i}\hat n_i\dot I_{ij}(t_c)
-\end{align}
-$$
 
 ### Case study
 take normal euclidean 3-space and apply a simple scaling transform by 
