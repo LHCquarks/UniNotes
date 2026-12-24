@@ -71,7 +71,9 @@ $$
 ### Definition
 "A tensor is an index-able object that transforms like a tensor"
 
-A tensor is an object that lives in a vector space that is the tensor product of a bunch of other vector spaces and their duals ($V \otimes W^* \otimes \dots \otimes$ U). The rank of a tensor is how many vector spaces that make up the combined vector space.
+A tensor is an object that lives in a vector space that is the tensor product of a bunch of other vector spaces and their duals ($V \otimes W^* \otimes \dots \otimes$ U). Further, the tensor must transform as we define a tensor must transform (this will be explained later). 
+
+The rank of a tensor is how many vector spaces that make up the combined vector space.
 ### Tensors as index-able objects
 Tensors themselves are independent of basis however, they are almost always expressed in a basis and thus tensor algebra almost always revolves around the analysis of the components of these tensors in different basis.
 
@@ -93,44 +95,13 @@ $$
 $$
 Indexes that are summed over are often called "summation indices" or "dummy indices".
 #### Examples
-##### Multipole example
-When doing some electrodynamics I needed to simplify the integral:
-$$
-\begin{align}
-\int_{\mathbb R^3} \dot J(\vec r', t_c) (\vec r' \cdot \hat n) d^3r'
-\end{align}
-$$
-where:
-- $J$ was the current density (a vector)
-- $\hat n$ was a unit vector pointing from the origin to the observer
+1. Write $A B v$ is tensor notation where $A, B$ are matrices and $v$ is a vector
+2. Write $\nabla \cdot \vec A$  in tensor notation
+3. Write $\vec a \times \vec b$ in tensor notation
+#### Exercise
 
-To do this I defined the tensor
-$$
-\begin{align}
-I_{i}^{j}(t) &= \int_{\mathbb R^3} r_i'J^j(\vec r', t) d^3r' \\
-\end{align}
-$$
-and thus our our integral became
-$$
-\begin{align}
-\left(\int_{\mathbb R^3} \dot J(\vec r', t_c) (\vec r' \cdot \hat n) d^3r'\right)^j &= \sum_{i}\hat n^i\dot I_i^j(t_c)
-\end{align}
-$$
-We also had already defined the electric quadropole tensor
-$$
-\begin{align}
-M_{ij}(t) &= \int_{\mathbb R^3} \rho(\vec r', t) r'_i r'_j d^3 r'
-\end{align}
-$$
-and the magnetic dipole as:
-$$
-\begin{align}
-m(t) &= \frac{1}{2} \int_{\mathbb R^3} \vec r' \times \vec J(\vec r', t) d^3 r'
-\end{align}
-$$
-
-
-### Case study
+### Transforming tensors
+#### Case study
 take normal euclidean 3-space and apply a simple scaling transform by 
 $$
 \begin{align}
@@ -149,8 +120,8 @@ X^1 e_1 + X^2e_2 + X^3 e_3 &= 2\tilde X^1e_1 + \tilde X^2 e_2 + \frac{1}{2}\tild
 \tilde X^3 &= 2X^3 \\
 \end{align}
 $$
-This is interesting as we have already discussed an object that transforms differently (the basis vectors). These two ways of transforming will form the basis of our discussion of tensors.
-### General Tensor and Transformations
+This is interesting as we have now discussed two objects that transforms differently (the basis vectors are the other). These two ways of transforming will form the basis of our discussion of tensors.
+#### General Tensor and Transformations
 
 Tensor algebra often revolves around studying how the elements of these tensors transform between different basis. We will focus on the situation where all the vector spaces that make up our tensors are $\mathbb R^4$.
 
@@ -212,20 +183,9 @@ $$
 \end{align}
 $$
 Wow. This means that when we want to transform a tensor we simply need to multiply the upper indexes by $M$ and multiply the lower indexes by $\Lambda$.
-### Summery
-A tensor is an object that transforms like a tensor, that transformation depends on the application and for special relativity is the Lorentz transform. Further, there are two types of indexes for a tensor which tell us whether that particular index uses the normal basis or the dual basis. The top index is called contra-variant because it transforms opposite to the basis vectors ($\Lambda^{-1}$) and the bottom index is called co-variant because it transforms in the same way as the basis vectors ($\Lambda$).
-### Einstein notation
-We will often see the pattern of a covariant and contra-variant index using the same variable being summed over, in this case we can just drop the summation sign as it is implicit under Einstein notation:
-$$
-\begin{align}
-\sum_\mu T^{\mu \sigma}_{\rho} A^{\lambda \nu}_{\mu} \rightarrow T^{\mu \sigma}_\rho A^{\lambda \nu}_\mu
-\end{align}
-$$
-Indexes that are summed over are often called "summation indices" or "dummy indices".
-### Examples
-1. Write $A B v$ is tensor notation where $A, B$ are matrices and $v$ is a vector
-2. Write $\nabla \cdot \vec A$  in tensor notation
-### Exercise
+#### Summery
+A tensor is an object that transforms like a tensor, that transformation depends on the application and for special relativity is the Lorentz transform. Further, there are two types of indexes for a tensor which tell us whether that particular index uses the normal basis or the dual basis. The top index is called contra-variant because it transforms opposite to the basis vectors ($M$) and the bottom index is called co-variant because it transforms in the same way as the basis vectors ($\Lambda$).
+#### Exercise
 It is given that the EM field tensor is given by:
 $$
 \begin{align}
@@ -285,6 +245,7 @@ $$
 \eta = \pmatrix{1 & 0 & 0 &0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & -1& 0  \\ 0 & 0 & 0 & -1}
 \end{align}
 $$
+#### Exercises
 ## 4-Vectors
 A 4-vector is a 4 dimensional vector that transforms via a Lorentz transform. For instance, an events space-time position is a 4-vector $X^\mu$ but a vector formed from components of the for vectors $A^\mu, B^\nu, C^\rho, D^\sigma$ like so $E^\mu = (A^0, B^1, C^2, D^3)$ is not a 4-vector.
 ### Finding a 4-vector
