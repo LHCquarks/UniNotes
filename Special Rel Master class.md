@@ -100,6 +100,7 @@ Indexes that are summed over are often called "summation indices" or "dummy indi
 3. Write $\vec a \times \vec b$ in tensor notation
 #### Exercises
 1. Write the $\text{Tr}(A)$ in tensor notation
+2. Use the identity $\epsilon^{ijk}\epsilon_{iml} = \delta^j_m\delta^k_l - \delta^j_l\delta^k_m$ to show $\vec a \times [\vec a \times \vec b] = $
 ### Transforming tensors
 #### Case study
 take normal euclidean 3-space and apply a simple scaling transform by 
