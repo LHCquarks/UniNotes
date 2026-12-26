@@ -188,7 +188,6 @@ Wow. This means that when we want to transform a tensor we simply need to multip
 #### Summery
 A tensor is an object that transforms like a tensor, that transformation depends on the application and for special relativity is the Lorentz transform. Further, there are two types of indexes for a tensor which tell us whether that particular index uses the normal basis or the dual basis. The top index is called contra-variant because it transforms opposite to the basis vectors ($M$) and the bottom index is called co-variant because it transforms in the same way as the basis vectors ($\Lambda$).
 #### Exercise
-##### Challenge exercise
 It is given that the EM field tensor is given by:
 $$
 \begin{align}
@@ -242,13 +241,16 @@ X_\mu X^\mu &= \eta_{\mu\nu}X^\nu X^\mu \\
 X^0X^0 - X^1X^1 - X^2X^2 - X^3X^3  &= \eta_{\mu\nu}X^\nu X^\mu
 \end{align}
 $$
-The object that achieves this is:
+The object that achieves this is the Minkowski metric:
 $$
 \begin{align}
 \eta = \pmatrix{1 & 0 & 0 &0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & -1& 0  \\ 0 & 0 & 0 & -1}
 \end{align}
 $$
 #### Exercises
+1. Given $X^\mu = (1,2,3,4)$, find $X_\mu$
+2. Calculate $X_\mu X^\mu$
+3. Given $A^\mu = (2,1,0,0)$ and $B^\mu = (3, 0, 2, 0)$ find $A_\mu B^\mu$. Do a Lorentz transform with $v = 0.5 c$ and calculate $A^\mu B_\mu$
 ## 4-Vectors
 A 4-vector is a 4 dimensional vector that transforms via a Lorentz transform. For instance, an events space-time position is a 4-vector $X^\mu$ but a vector formed from components of the for vectors $A^\mu, B^\nu, C^\rho, D^\sigma$ like so $E^\mu = (A^0, B^1, C^2, D^3)$ is not a 4-vector.
 ### Finding a 4-vector
