@@ -100,7 +100,8 @@ Indexes that are summed over are often called "summation indices" or "dummy indi
 3. Write $\vec a \times \vec b$ in tensor notation
 #### Exercises
 1. Write the $\text{Tr}(A)$ in tensor notation
-2. Use the identity $\epsilon^{ijk}\epsilon_{iml} = \delta^j_m\delta^k_l - \delta^j_l\delta^k_m$ to show $\vec a \times [\vec a \times \vec b] = $
+2. Show $\vec a \cdot (\vec a \times \vec b) = 0$
+3. Use the identity $\epsilon^{ijk}\epsilon_{iml} = \delta^j_m\delta^k_l - \delta^j_l\delta^k_m$ to show $\vec a \times [\vec a \times \vec b] = \vec b(\vec a \cdot \vec c) - \vec c (\vec a \cdot \vec b)$
 ### Transforming tensors
 #### Case study
 take normal euclidean 3-space and apply a simple scaling transform by 
@@ -187,6 +188,7 @@ Wow. This means that when we want to transform a tensor we simply need to multip
 #### Summery
 A tensor is an object that transforms like a tensor, that transformation depends on the application and for special relativity is the Lorentz transform. Further, there are two types of indexes for a tensor which tell us whether that particular index uses the normal basis or the dual basis. The top index is called contra-variant because it transforms opposite to the basis vectors ($M$) and the bottom index is called co-variant because it transforms in the same way as the basis vectors ($\Lambda$).
 #### Exercise
+##### Challenge exercise
 It is given that the EM field tensor is given by:
 $$
 \begin{align}
