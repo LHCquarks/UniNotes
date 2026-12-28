@@ -15,10 +15,25 @@
               "state": {
                 "file": "Special Rel Master class.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Special Rel Master class"
+            }
+          },
+          {
+            "id": "45397068fdba84ce",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
             }
           },
           {
@@ -35,7 +50,8 @@
               "title": "Multipole expansion"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,7 +204,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a50c19d6f12540c1",
+  "active": "45397068fdba84ce",
   "lastOpenFiles": [
     "Phys/PHYS3114/Electrodynamics/Multipole expansion.md",
     "Special Rel Master class.md",
