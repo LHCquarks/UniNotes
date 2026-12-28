@@ -187,6 +187,9 @@ $$
 Wow. This means that when we want to transform a tensor we simply need to multiply the upper indexes by $M$ and multiply the lower indexes by $\Lambda$.
 #### Summery
 A tensor is an object that transforms like a tensor, that transformation depends on the application and for special relativity is the Lorentz transform. Further, there are two types of indexes for a tensor which tell us whether that particular index uses the normal basis or the dual basis. The top index is called contra-variant because it transforms opposite to the basis vectors ($M$) and the bottom index is called co-variant because it transforms in the same way as the basis vectors ($\Lambda$).
+#### Example
+1. $X^\mu = (2, 1, 0, 0)$, $v = 4/5 c$  find $\tilde X$
+2. $K_\mu = (-\omega / c, \vec k)$  where $k = \omega / c$. Show relitavistic dopler effect
 #### Exercise
 It is given that the EM field tensor is given by:
 $$
