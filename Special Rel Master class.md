@@ -67,6 +67,8 @@ $$
 \end{align}
 $$
 ...
+### Example
+
 ## Super secret tensor masterclass
 ### Definition
 "A tensor is an index-able object that transforms like a tensor"
