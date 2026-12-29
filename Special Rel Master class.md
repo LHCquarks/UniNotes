@@ -68,7 +68,7 @@ $$
 $$
 ...
 ### Example
-
+Bob has a rod that he measures to be of length $l$, Alice wishes to measure Bob's rod but is moving with velocity $0.5c$ relative to Bob. What length does Alice measure Bob's rod to be?
 ## Super secret tensor masterclass
 ### Definition
 "A tensor is an index-able object that transforms like a tensor"
